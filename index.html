@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F8F5EA">
+
+    <title>Desconecta para reconectar</title>
+
+    <meta name="description" content="Una pausa también es avanzar. Descubre una nueva forma de recuperar tu atención y bienestar digital.">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+
+    <header class="navbar">
+
+        <a href="#inicio" class="logo">
+            desconecta<span>.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#experiencia">La experiencia</a>
+            <a href="#pausas">Las pausas</a>
+        </nav>
+
+        <a href="#progreso" class="nav-button">
+            Mi progreso
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- PORTADA -->
+
+        <section class="hero" id="inicio">
+
+            <canvas id="particles"></canvas>
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    BIENESTAR DIGITAL · DICIEMBRE 2026
+                </p>
+
+                <h1>
+                    Desconecta<br>
+                    para <span>reconectar.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Vivimos conectados. Es momento de hacer una pausa,
+                    recuperar nuestra atención y volver a conectar
+                    con lo importante.
+                </p>
+
+            </div>
+
+            <div class="hero-footer">
+
+                <span>
+                    UNA PAUSA TAMBIÉN ES AVANZAR.
+                </span>
+
+                <span class="scroll-indicator">
+                    DESLIZA PARA DESCUBRIR ↓
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCIA CONTINUA DE PARTÍCULAS -->
+
+        <section class="story" id="experiencia">
+
+            <div class="story-sticky">
+
+                <canvas id="story-particles"></canvas>
+
+                <div class="story-content">
+
+                    <p class="eyebrow" id="story-number">
+                        01 — CONEXIÓN
+                    </p>
+
+                    <h2 id="story-title">
+                        Siempre<br>conectados.
+                    </h2>
+
+                    <p id="story-description">
+                        Las pantallas forman parte de nuestra vida.
+                        Estudiamos, nos comunicamos y nos entretenemos
+                        a través de ellas.
+                    </p>
+
+                </div>
+
+                <div class="story-progress">
+
+                    <span id="story-counter">
+                        01 / 04
+                    </span>
+
+                    <div class="progress-track">
+                        <div id="story-progress-bar"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LAS CUATRO PAUSAS -->
+
+        <section class="pauses-section" id="pausas">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    02 — EL RETO
+                </p>
+
+                <h2>
+                    Pequeñas pausas.<br>
+                    Grandes hábitos.
+                </h2>
+
+                <p>
+                    Cuatro días para descubrir que unos minutos
+                    de descanso pueden marcar una diferencia.
+                </p>
+
+            </div>
+
+            <div class="pause-grid">
+
+                <article class="pause-card">
+                    <span class="pause-day">DÍA 01 · JUEVES 17</span>
+                    <h3>Relajación muscular</h3>
+                    <p>
+                        Dedica unos minutos a relajar suavemente
+                        los músculos y liberar tensiones.
+                    </p>
+                </article>
+
+                <article class="pause-card">
+                    <span class="pause-day">DÍA 02 · VIERNES 18</span>
+                    <h3>Descanso visual</h3>
+                    <p>
+                        Aparta la mirada de la pantalla y permite
+                        que tus ojos descansen cad 30 min por 10 min.
+                    </p>
+                </article>
+
+                <article class="pause-card">
+                    <span class="pause-day">DÍA 03 · SÁBADO 19</span>
+                    <h3>Activación corporal</h3>
+                    <p>
+                        Incorpora cada 40 min movimientos suaves para
+                        interrumpir el tiempo prolongado sentado durante 5 min.
+                    </p>
+                </article>
+
+                <article class="pause-card">
+                    <span class="pause-day">DÍA 04 · DOMINGO 20</span>
+                    <h3>Relajación mental</h3>
+                    <p>
+                        Reduce el ritmo, respira tranquilamente
+                        y dedica un momento a descansar cada 40 min.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROGRESO DEL ESTUDIANTE -->
+
+        <section class="progress-section" id="progreso">
+
+            <p class="eyebrow">
+                03 — TU RECORRIDO
+            </p>
+
+            <h2>
+                Tu progreso<br>
+                comienza aquí.
+            </h2>
+
+            <p>
+                Ingresa con tu correo electrónico y registra
+                tu participación en el reto.
+            </p>
+
+
+            <!-- ACCESO Y REGISTRO -->
+
+            <div class="access-code-area" id="auth-container">
+
+                <h3>Accede a tu cuenta.</h3>
+
+                <p>
+                    Inicia sesión para registrar tus pausas
+                    y consultar tu progreso personal.
+                </p>
+
+                <div class="auth-tabs">
+
+                    <button
+                        type="button"
+                        class="auth-tab active"
+                        id="show-login">
+                        Iniciar sesión
+                    </button>
+
+                    <button
+                        type="button"
+                        class="auth-tab"
+                        id="show-register">
+                        Crear cuenta
+                    </button>
+
+                </div>
+
+
+                <!-- INICIO DE SESIÓN -->
+
+                <form id="login-form" class="auth-form">
+
+                    <label for="login-email">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="login-email"
+                        name="email"
+                        placeholder="tu.correo@institucion.edu.ec"
+                        autocomplete="email"
+                        required>
+
+                    <label for="login-password">
+                        Contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="login-password"
+                        name="password"
+                        placeholder="Tu contraseña"
+                        autocomplete="current-password"
+                        required>
+
+                    <button type="submit" class="auth-submit">
+                        Iniciar sesión
+                    </button>
+
+                    <button
+                        type="button"
+                        class="forgot-password"
+                        id="forgot-password">
+                        ¿Olvidaste tu contraseña?
+                    </button>
+
+                </form>
+
+
+                <!-- CREAR CUENTA -->
+
+                <form id="register-form" class="auth-form" hidden>
+
+                    <label for="register-email">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="register-email"
+                        name="email"
+                        placeholder="tu.correo@institucion.edu.ec"
+                        autocomplete="email"
+                        required>
+
+                    <label for="register-password">
+                        Crear contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="register-password"
+                        name="password"
+                        placeholder="Mínimo 8 caracteres"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required>
+
+                    <label for="confirm-password">
+                        Confirmar contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        placeholder="Repite tu contraseña"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required>
+
+                    <button type="submit" class="auth-submit">
+                        Crear mi cuenta
+                    </button>
+
+                </form>
+
+
+                <p
+                    id="auth-message"
+                    class="auth-message"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+                <p class="access-note">
+                    Tus registros de participación estarán asociados
+                    a tu cuenta y protegidos mediante acceso autorizado.
+                </p>
+
+            </div>
+
+
+            <!-- PANEL PERSONAL DEL ESTUDIANTE -->
+
+            <div class="student-dashboard" id="student-dashboard" hidden>
+
+                <div class="dashboard-header">
+
+                    <div>
+                        <span class="dashboard-label">MI CUENTA</span>
+
+                        <h3>Mi progreso.</h3>
+
+                        <p id="student-email"></p>
+                    </div>
+
+                    <button type="button" id="logout-button">
+                        Cerrar sesión
+                    </button>
+
+                </div>
+
+
+                <!-- JORNADA ACTUAL -->
+
+                <div class="today-progress" id="today-progress">
+
+                    <span class="dashboard-label">
+                        JORNADA ACTUAL
+                    </span>
+
+                    <h3 id="today-title">
+                        Tu pausa de hoy.
+                    </h3>
+
+                    <p id="today-description">
+                        Cuando realices la actividad correspondiente,
+                        confirma tu participación.
+                    </p>
+
+                    <button
+                        type="button"
+                        id="mark-complete"
+                        class="auth-submit">
+                        Sí, realicé la pausa
+                    </button>
+
+                    <p
+                        id="participation-message"
+                        role="status">
+                    </p>
+
+                </div>
+
+
+                <!-- HISTORIAL DE PARTICIPACIÓN -->
+
+                <div class="student-history">
+
+                    <h3>Mi recorrido</h3>
+
+                    <div id="participation-list">
+                        <p>Tus jornadas aparecerán aquí.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer">
+
+        <a href="#inicio" class="logo">
+            desconecta<span>.</span>
+        </a>
+
+        <p>
+            Una pausa también es avanzar.
+        </p>
+
+        <span>
+            © 2026 · DESCONecta PARA RECONECTAR
+        </span>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
